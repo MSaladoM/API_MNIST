@@ -1,0 +1,63 @@
+# MNIST Digit Classification API - Dependencies
+# Install all dependencies with: pip install -r requirements.txt
+
+# ============================================================================
+# Core API Framework
+# ============================================================================
+# FastAPI: Modern, fast web framework for building APIs
+fastapi==0.104.1
+
+# Uvicorn: Lightning-fast ASGI server for running FastAPI applications
+uvicorn[standard]==0.24.0
+
+# Python-multipart: Required for handling file uploads in FastAPI
+python-multipart==0.0.6
+
+# ============================================================================
+# Deep Learning & Model Libraries
+# ============================================================================
+# PyTorch: Deep learning framework (CPU version by default)
+# For GPU support, see: https://pytorch.org/get-started/locally/
+torch==2.1.0
+torchvision==0.16.0
+
+# Transformers: HuggingFace library for pretrained models
+transformers==4.35.0
+
+# ============================================================================
+# Image Processing
+# ============================================================================
+# Pillow: Python Imaging Library for image manipulation
+Pillow==10.1.0
+
+# ============================================================================
+# Utilities
+# ============================================================================
+# NumPy: Fundamental package for numerical computing
+numpy==1.24.3
+
+# Requests: HTTP library for making API calls (used in testing)
+requests==2.31.0
+
+# ============================================================================
+# Testing & Visualization (for Jupyter notebook)
+# ============================================================================
+# Jupyter: Interactive notebook environment for testing the API
+jupyter==1.0.0
+
+# Matplotlib: Plotting library for visualizations
+matplotlib==3.7.1
+
+# Scikit-learn: Machine learning utilities (used for confusion matrix)
+scikit-learn==1.3.0
+
+# Seaborn: Statistical data visualization library
+seaborn==0.12.2
+
+# ============================================================================
+# Notes:
+# - All versions are pinned for reproducibility
+# - Total installation size: ~2-3 GB (includes PyTorch)
+# - First API run will download an additional ~300MB model from HuggingFace
+# - For GPU support, replace torch/torchvision with CUDA-enabled versions
+# ============================================================================
